@@ -1,0 +1,29 @@
+{
+  "name": "gaugeforge-pcb-skills",
+  "owner": {
+    "name": "GaugeForge",
+    "url": "https://github.com/GaugeForge"
+  },
+  "metadata": {
+    "description": "Agent skills for KiCad PCB design, JLCPCB sourcing and ordering, and hardware bring-up testing",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pcb",
+      "description": "Hardware project structure, KiCad schematics, PCB layout and panelization, JLCPCB sourcing/ordering (China site), and hardware bring-up test planning and bench testing",
+      "source": "./",
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./skills/hardware-project",
+        "./skills/kicad-schematic",
+        "./skills/kicad-pcb-layout",
+        "./skills/kicad-panel",
+        "./skills/jlc-order",
+        "./skills/test-planning",
+        "./skills/bench-testing"
+      ]
+    }
+  ]
+}

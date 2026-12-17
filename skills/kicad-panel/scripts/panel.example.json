@@ -1,0 +1,20 @@
+{
+  "name": "demo_panel",
+  "output_dir": "panel-out",
+  "boards": {
+    "board_a": {"pcb": "src/board_a/board_a.kicad_pcb", "gerbers": "src/board_a/board_a_gerbers.zip", "no_tab_edges": ["left"]},
+    "board_b": {"pcb": "src/board_b/board_b.kicad_pcb", "gerbers": "src/board_b/board_b_gerbers.zip", "no_tab_edges": ["left"]},
+    "board_c": {"pcb": "src/board_c/board_c.kicad_pcb", "gerbers": "src/board_c/board_c_gerbers.zip", "no_tab_edges": ["left", "right"], "label": "C 板"},
+    "board_d": {"pcb": "src/board_d/board_d.kicad_pcb", "no_tab_edges": ["left"]},
+    "board_e": {"pcb": "src/board_e/board_e.kicad_pcb", "no_tab_edges": ["left"]},
+    "board_f": {"pcb": "src/board_f/board_f.kicad_pcb", "no_tab_edges": ["left"]}
+  },
+  "grid": [
+    ["board_a", "board_b", "board_c"],
+    ["board_d", "board_e", "board_f"]
+  ],
+  "design_rules_from": "board_a",
+  "params": {
+    "mousebite_offset_mm": -0.05
+  }
+}

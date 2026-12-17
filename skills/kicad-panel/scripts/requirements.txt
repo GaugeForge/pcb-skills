@@ -1,0 +1,12 @@
+# kicad-panel 脚本用的环境。要能 import pcbnew，所以 venv 建在 KiCad 10 自带的 Python（3.11）上，带 --system-site-packages。
+# 在项目仓库根目录下建 .venv（下面的命令在仓库根目录里跑）：
+#   Windows: "%LOCALAPPDATA%\Programs\KiCad\10.0\bin\python.exe" -m venv --system-site-packages .venv
+#            （KiCad 装给所有用户的，Python 在 "C:\Program Files\KiCad\10.0\bin\python.exe"）
+#   macOS:   /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 -m venv --system-site-packages .venv
+#   再用 .venv 里的 python：python -m pip install -r <专题目录>/requirements.txt
+# numpy 和 pillow 用 KiCad 自带的，不另装。kicad-cli 的位置见 panel_config.find_kicad_cli()。
+# 这组版本在 KiCad 10.0.5 上验证过。
+kikit==1.8.1
+shapely==2.2.0
+pygerber==2.4.3
+matplotlib==3.11.2
